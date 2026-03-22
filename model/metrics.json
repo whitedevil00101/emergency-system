@@ -1,0 +1,25 @@
+{
+  "threshold": 0.4,
+  "recall_emergency": 0.85,
+  "precision_emergency": 0.7522,
+  "f1_score": 0.7981,
+  "confusion_matrix": [
+    [
+      172,
+      28
+    ],
+    [
+      15,
+      85
+    ]
+  ],
+  "features": [
+    "HR",
+    "SBP",
+    "DBP",
+    "RR",
+    "BT",
+    "Age"
+  ],
+  "false_negatives": 15
+}
